@@ -1,0 +1,12 @@
+# Secrets
+Secrets.xcconfig
+GoogleService-Info.plist
+
+# Xcode user data
+*.xcuserdata
+
+# Build files
+DerivedData
+
+# macOS
+.DS_Store
